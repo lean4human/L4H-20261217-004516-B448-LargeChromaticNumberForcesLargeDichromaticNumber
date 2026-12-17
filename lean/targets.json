@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-004516-B448-LargeChromaticNumberForcesLargeDichromaticNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "aa95521db67aa122bdfb8436e46d20473f8cbcc1d7e39a6510ed67385f4b3ead",
+      "source": {
+        "revision": "fbc2a709ed719d48934751139cc507f70d5d7eb6",
+        "path": "README.md",
+        "sha256": "5a5f8390e925b8e878fc0f16743b21978f5f2070de4363c305109b5dfa7e68ed",
+        "authors": [
+          "Paul Erdős",
+          "Victor Neumann-Lara"
+        ],
+        "locator": "Chapter pp. 261–264, first question, on chromatic number as located in Erdős Problems #761. Erdős Problems #761, first question, on chromatic number. “Must a graph with large chromatic number have large dichromatic number?”",
+        "prior_credit": "The first question is attributed to Paul Erdős and Victor Neumann-Lara in Erdős Problems 761. The index cites the 1993 chapter by Erdős and Gimbel."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove the following statement. For every $k\\in\\mathbb{N}$ there is an $m\\in\\mathbb{N}$ such that every finite simple graph $G$ with $\\chi(G)\\ge m$ satisfies $\\delta(G)\\ge k$.",
+          "title": "Does large chromatic number force large dichromatic number?",
+          "value": "The statement asks for a uniform chromatic threshold that guarantees an orientation requiring any prescribed number of colours to avoid monochromatic directed cycles."
+        },
+        "zh": {
+          "statement": "证明或否证下述命题。对每个 $k\\in\\mathbb{N}$，都存在 $m\\in\\mathbb{N}$，使得每个满足 $\\chi(G)\\ge m$ 的有限简单图 $G$ 都有 $\\delta(G)\\ge k$。",
+          "title": "高色数是否迫使高有向色数？",
+          "value": "形式化明确了统一的色数阈值。达到该阈值的每个图都存在一种定向，使避免单色有向圈所需的颜色至少达到预先给定的数目。"
+        }
+      }
+    }
+  }
 }
